@@ -18,7 +18,6 @@ You can select the dataset by `topic`, spatial `scale`, or directly by search en
 
 
 ```{r load}
-
 # Load libraries
 library(googlesheets4) # load data
 library(crosstalk) # interactive filter
