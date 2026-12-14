@@ -7,8 +7,14 @@
   <a href="https://choosealicense.com/licenses/gpl-3.0/">
     <img src="https://img.shields.io/badge/License-GPL%20v3-blue.svg" alt="License GPL v3">
   </a>
+  <a href="https://doi.org/10.5281/zenodo.25186524">
+    <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25186524.svg" alt="DOI:10.5281/zenodo.251865245">
+  </a>
 </p>
 
+![Summary of terrameta](img/illu.png)
+
+<br>
 
 <p align="center">
   <a href="#content">Content</a> •
@@ -64,10 +70,11 @@ The metadata and the website are licensed under [GPL 3.0](https://choosealicense
 
 ## Citation
 
-> Frelat R (2026) terrameta: metadata about spatial datasets relevant for terrestrial ecologists. URL: <https://frbcesab.github.io/terrameta/>
+> Frelat R (2026) terrameta: metadata about spatial datasets relevant for terrestrial ecologists. URL: <https://frbcesab.github.io/terrameta/> DOI:[10.5281/zenodo.251865245](https://doi.org/10.5281/zenodo.25186524)
 
 
 ## See also
 
 Discover the other materials and R-packages developed by the FRB-CESAB and its partners: <https://frbcesab.github.io/>
+
 <br>
